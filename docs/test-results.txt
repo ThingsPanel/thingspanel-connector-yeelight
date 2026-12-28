@@ -1,0 +1,15 @@
+go version
+go version go1.23.12 linux/amd64
+all modules verified
+=== RUN   TestBindingLifecycle
+--- PASS: TestBindingLifecycle (0.00s)
+=== RUN   TestCIDRGuard
+--- PASS: TestCIDRGuard (0.00s)
+=== RUN   TestNativeTCP
+--- PASS: TestNativeTCP (0.00s)
+=== RUN   TestYeelightEndpointReject
+--- PASS: TestYeelightEndpointReject (0.00s)
+PASS
+ok  	github.com/ThingsPanel/thingspanel-connector-yeelight	1.044s
+6759d7f68047a754f9f50d9e55111ec69f27dd381e33a9440338fda41ac9a0db  /tmp/final-yeelight-amd64
+c527d9b5f7e2af4a6ab3bb1fc8724cc4adeea89148152518c99bb999e606cfad  /tmp/final-yeelight-arm64

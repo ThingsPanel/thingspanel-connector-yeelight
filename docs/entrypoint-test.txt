@@ -1,0 +1,13 @@
+=== RUN   TestBindingLifecycle
+--- PASS: TestBindingLifecycle (0.00s)
+=== RUN   TestCIDRGuard
+--- PASS: TestCIDRGuard (0.00s)
+=== RUN   TestNativeTCP
+--- PASS: TestNativeTCP (0.01s)
+=== RUN   TestYeelightEndpointReject
+--- PASS: TestYeelightEndpointReject (0.00s)
+PASS
+ok  	github.com/ThingsPanel/thingspanel-connector-yeelight	(cached)
+{"instanceID":"smoke","serviceIdentifier":"yeelight","status":"ok"}
+{"schema":{"properties":{"base_url":{"title":"Authorized device endpoint","type":"string"}},"required":["base_url"],"title":"Yeelight 局域网灯具","type":"object"}}
+

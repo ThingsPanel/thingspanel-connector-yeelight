@@ -1,0 +1,3 @@
+ThingsPanel first-party connector implementation; Apache-2.0 release candidate.
+Uses official ThingsPanel service-go Connector Kit and SDK v1.1.0. The SDK license grant covers its fixed commit fa39f24ea7bdcbe781029ec515713e7804250134; see licenses/.
+Third-party Go modules retain their own licenses. No MPL WebThings source copied.

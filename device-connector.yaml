@@ -1,0 +1,25 @@
+apiVersion: device-connector/v1alpha1
+kind: DeviceConnectorManifest
+metadata:
+  name: yeelight
+  displayName: "Yeelight 局域网灯具"
+  connectorKey: yeelight
+  version: "1.0.0"
+spec:
+  image: ghcr.io/thingspanel/thingspanel-connector-yeelight:v1.0.0
+  httpPort: 9001
+  healthCheckPath: /health
+  mqttTopicPrefix: "plugin/yeelight/"
+  deviceTypeSupport: direct
+  httpCallbacksEnabled: true
+  additionalInfo:
+    integration_kind: service_access
+  envVars:
+    # Supply the connector-specific ALLOWED_CIDRS via the operator installation policy.
+    LOG_LEVEL: "info"
+    SERVICE_SYNC_INTERVAL: "60s"
+  resources:
+    cpuRequest: "100m"
+    memoryRequest: "64Mi"
+    cpuLimit: "500m"
+    memoryLimit: "256Mi"
