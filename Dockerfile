@@ -9,6 +9,6 @@ RUN apk add --no-cache ca-certificates && adduser -D -H -u 10001 app
 COPY --from=build /out/app /app
 COPY LICENSE NOTICE /licenses/
 COPY licenses/ /licenses/dependencies/
-USER 10001
+USER 65534:65534
 EXPOSE 9001
 ENTRYPOINT ["/app"]
